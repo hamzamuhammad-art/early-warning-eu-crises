@@ -1,0 +1,4 @@
+Model,AUC-ROC,Precision (Crisis),Recall (Crisis),F1 (Crisis)
+Logistic Regression,0.5122,0.2034,0.2222,0.2124
+Random Forest,0.5987,0.4706,0.4444,0.4571
+XGBoost,0.7178,0.8333,0.5556,0.6667

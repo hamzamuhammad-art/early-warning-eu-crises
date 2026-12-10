@@ -1,0 +1,14 @@
+# Tested with Python 3.13
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.8.0
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+lightgbm==4.7.0
+shap==0.54.1
+PyALE==1.2.0
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyterlab
+ipykernel==7.4.0

@@ -1,0 +1,5 @@
+Stage,Model,AUC-ROC,Recall (Crisis),F1 (Crisis)
+Stage 1,Logistic Regression,0.5122,0.2222,0.2124
+Stage 1,Random Forest,0.5987,0.4444,0.4571
+Stage 2,Logistic Regression,0.5122,0.2222,0.2124
+Stage 2,Random Forest,0.5987,0.4444,0.4571

@@ -1,0 +1,5 @@
+Test,AUC-ROC
+Main Model (XGBoost),0.7178
+Sensitivity 1 — Without Lending Rate,0.7178
+Sensitivity 2 — Financial Crisis Only,N/A
+Sensitivity 2 — Sovereign Crisis Only,N/A

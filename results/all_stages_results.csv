@@ -1,0 +1,6 @@
+Stage,Model,AUC-ROC,Recall (Crisis),F1 (Crisis)
+Stage 1,RF Baseline,0.5987,0.4444,0.4571
+Stage 2,RF + Governance,0.5987,0.4444,0.4571
+Stage 3 EZ,RF Eurozone,0.6292,0.4667,0.4746
+Stage 3 NEZ,RF Non-Eurozone,0.5411,0.4167,0.4348
+Stage 4,RF + Fixed Effects,0.5519,0.2407,0.268

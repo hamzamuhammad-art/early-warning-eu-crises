@@ -1,0 +1,11 @@
+Rank,Feature,Mean |SHAP|
+1,vix_lag2,2.2258
+2,gdp_growth_roll3,0.6851
+3,gdp_growth,0.684
+4,gdp_per_capita_growth,0.5737
+5,vix,0.4217
+6,current_account,0.3355
+7,fiscal_balance_lag1,0.3339
+8,inflation,0.2922
+9,current_account_lag1,0.2831
+10,unemployment_lag3,0.2816

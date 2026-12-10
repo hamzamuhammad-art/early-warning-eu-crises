@@ -1,0 +1,4 @@
+Group,Observations,Crisis Rate,AUC-ROC,Recall (Crisis),F1 (Crisis)
+All Countries,150,0.36,0.5987,0.4444,0.4571
+Eurozone,90,0.333,0.6292,0.4667,0.4746
+Non-Eurozone,60,0.4,0.5411,0.4167,0.4348
